@@ -38,7 +38,7 @@ alias ls='eza --icons --group-directories-first'
 alias ll='eza -lh --icons --group-directories-first'
 alias la='eza -lah --icons --group-directories-first'
 alias cat='bat --style=plain'
-alias syu='yay -Syu'
+alias syu='yay -Syu && flatpak update'
 alias clean='pacman -Qtdq | sudo pacman -Rns - 2>/dev/null || echo "No orphaned packages found."'
 alias ccache='yay -Sc'
 
