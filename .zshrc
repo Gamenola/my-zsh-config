@@ -45,6 +45,7 @@ alias ccache='yay -Sc'
 # System & Maintenance Aliases
 alias mirrors='sudo reflector --protocol https --latest 10 --sort rate --save /etc/pacman.d/mirrorlist'
 alias open='xdg-open'
+alias fort="sudo efibootmgr -n 0002 && systemctl reboot"
 
 # Tools Initialization
 eval "$(zoxide init zsh)"
